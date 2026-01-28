@@ -1,11 +1,10 @@
 import StarfieldBackground from "@/components/StarfieldBackground";
-import Navbar from "@/components/Navbar";
+import ControlDeckNavbar from "@/components/ControlDeckNavbar";
 import HeroSection from "@/components/HeroSection";
-import StatsSection from "@/components/StatsSection";
-import AboutSection from "@/components/AboutSection";
-import EventsSection from "@/components/EventsSection";
+import MissionBriefing from "@/components/MissionBriefing";
+import EventCarousel from "@/components/EventCarousel";
 import AccommodationSection from "@/components/AccommodationSection";
-import Footer from "@/components/Footer";
+import NewFooter from "@/components/NewFooter";
 
 const Index = () => {
   return (
@@ -15,13 +14,12 @@ const Index = () => {
       
       {/* Content */}
       <div className="relative z-10">
-        <Navbar />
+        <ControlDeckNavbar />
         <HeroSection />
-        <StatsSection />
-        <AboutSection />
-        <EventsSection />
+        <MissionBriefing />
+        <EventCarousel />
         <AccommodationSection />
-        <Footer />
+        <NewFooter />
       </div>
     </div>
   );
