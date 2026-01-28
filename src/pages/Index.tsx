@@ -1,11 +1,27 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import StarfieldBackground from "@/components/StarfieldBackground";
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import StatsSection from "@/components/StatsSection";
+import AboutSection from "@/components/AboutSection";
+import EventsSection from "@/components/EventsSection";
+import AccommodationSection from "@/components/AccommodationSection";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <div className="relative min-h-screen bg-background overflow-x-hidden">
+      {/* Starfield Background */}
+      <StarfieldBackground />
+      
+      {/* Content */}
+      <div className="relative z-10">
+        <Navbar />
+        <HeroSection />
+        <StatsSection />
+        <AboutSection />
+        <EventsSection />
+        <AccommodationSection />
+        <Footer />
       </div>
     </div>
   );
