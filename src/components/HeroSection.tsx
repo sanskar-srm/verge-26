@@ -74,9 +74,9 @@ const HeroSection = () => {
             March 1st - 2nd | <span className="text-primary">Innovate</span> • <span className="text-space-purple">Create</span> • <span className="text-space-pink">Elevate</span>
           </motion.p>
 
-          {/* CTA Button */}
+          {/* CTA Button - Scroll to Events */}
           <motion.a
-            href="#events"
+            href="#mission-briefing"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 1.2 }}
@@ -86,7 +86,7 @@ const HeroSection = () => {
                        hover:bg-primary hover:text-primary-foreground transition-all duration-300 pulse-glow flex items-center gap-3"
           >
             <Rocket className="w-5 h-5 group-hover:rotate-12 transition-transform" />
-            Launch Mission
+            Explore Mission
           </motion.a>
         </div>
       </div>
