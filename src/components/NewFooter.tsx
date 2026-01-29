@@ -21,11 +21,8 @@ const NewFooter = () => {
           {/* Left Column - Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center">
-                <Rocket className="w-4 h-4 text-primary" />
-              </div>
-              <h3 className="font-orbitron text-xl font-bold text-foreground">
-                VERGE 2025
+              <h3 className="font-orbitron text-xl font-bold neon-text text-primary">
+                VERGE 2026
               </h3>
             </div>
             <p className="text-muted-foreground leading-relaxed">
@@ -36,7 +33,7 @@ const NewFooter = () => {
 
           {/* Center Column - Quick Links */}
           <div className="md:text-center">
-            <h4 className="font-orbitron text-sm text-primary tracking-widest mb-6">
+            <h4 className="font-orbitron text-sm text-primary tracking-widest mb-6 neon-text">
               // QUICK LINKS
             </h4>
             <ul className="space-y-3">
@@ -55,7 +52,7 @@ const NewFooter = () => {
 
           {/* Right Column - Contact */}
           <div className="md:text-right">
-            <h4 className="font-orbitron text-sm text-primary tracking-widest mb-6">
+            <h4 className="font-orbitron text-sm neon-text text-primary tracking-widest mb-6">
               // CONTACT INFO
             </h4>
             <ul className="space-y-4">
@@ -106,14 +103,10 @@ const NewFooter = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-border/50 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-muted-foreground text-sm text-center md:text-left">
-            © 2025 Verge - SRM University Delhi-NCR. All rights reserved.
+        <div className="mt-12 pt-8 border-t border-border/50 md:flex-row items-center justify-between gap-4">
+          <p className="text-muted-foreground text-sm text-center font-orbitron neon-text tracking-widest mb-6">
+            Made with ❤️ By Sanskar Bhadani
           </p>
-          <div className="flex items-center gap-2 text-xs text-muted-foreground">
-            <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-            <span className="font-orbitron tracking-wider">SYSTEMS ONLINE</span>
-          </div>
         </div>
       </div>
     </footer>

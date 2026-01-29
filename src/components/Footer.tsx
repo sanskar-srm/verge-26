@@ -11,8 +11,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
           {/* Brand */}
           <div>
-            <h3 className="font-orbitron text-2xl font-bold text-foreground mb-4 neon-text text-primary">
-              VERGE 2025
+            <h3 className="font-orbitron text-2xl font-bold mb-4 neon-text text-primary">
+              VERGE 2026
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The biggest technical extravaganza at SRM University Delhi-NCR. 
@@ -99,7 +99,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm text-center md:text-left">
-            © 2025 Verge - SRM University Delhi-NCR. All rights reserved.
+            © 2026 Verge - SRM University Delhi-NCR. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>

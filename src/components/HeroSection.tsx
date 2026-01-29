@@ -54,16 +54,16 @@ const HeroSection = () => {
             >
               {/* Logo inside the planet */}
               <motion.img
-                src="/placeholder.svg"
+                src="/VergeWebLogo.png"
                 alt="Verge Logo"
-                className="w-20 h-20 md:w-28 md:h-28 object-contain"
+                className="w-50 h-50 md:w-48 md:h-w-52 object-contain"
                 animate={{ 
                   scale: [1, 1.05, 1],
                   opacity: [0.9, 1, 0.9]
                 }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                 style={{
-                  filter: "drop-shadow(0 0 20px hsl(187 96% 42% / 0.5))"
+                  filter: "drop-shadow(0 0 20px hsl(187 2% 14% / 0.5))"
                 }}
               />
             </motion.div>
@@ -76,7 +76,7 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.5 }}
             className="font-orbitron text-6xl md:text-8xl lg:text-9xl font-black tracking-wider mb-4 neon-text text-primary"
           >
-            VERGE 2025
+            VERGE 2026
           </motion.h1>
 
           {/* Subtitle */}
@@ -86,7 +86,7 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="font-orbitron text-lg md:text-2xl text-foreground/80 tracking-widest mb-8"
           >
-            March 1st - 2nd | <span className="text-primary">Innovate</span> • <span className="text-space-purple">Create</span> • <span className="text-space-pink">Elevate</span>
+            March 12th - 14th | <span className="text-primary">Innovate</span> • <span className="text-space-purple">Create</span> • <span className="text-space-pink">Elevate</span>
           </motion.p>
 
           {/* CTA Button - Scroll to Events */}
@@ -101,7 +101,7 @@ const HeroSection = () => {
                        hover:bg-primary hover:text-primary-foreground transition-all duration-300 pulse-glow flex items-center gap-3"
           >
             <Rocket className="w-5 h-5 group-hover:rotate-12 transition-transform" />
-            Explore Mission
+            Explore Events
           </motion.a>
         </div>
       </div>

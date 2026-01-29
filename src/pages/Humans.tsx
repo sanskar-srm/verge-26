@@ -18,42 +18,42 @@ const teamSubTabs = [
 ];
 
 const teamLeads = [
-  { name: "Arjun Sharma", position: "Technical Lead", department: "Computer Science", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Priya Patel", position: "Design Lead", department: "UI/UX", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Rahul Verma", position: "Operations Lead", department: "Management", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Sneha Gupta", position: "Marketing Lead", department: "Communications", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Amit Singh", position: "Sponsorship Lead", department: "Business", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Kavya Reddy", position: "Content Lead", department: "Media", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Sanskar Bhadani", position: "Organiser", department: "Computer Science", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Organiser", department: "UI/UX", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Organiser", department: "Management", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Organiser", department: "Communications", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Organiser", department: "Business", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Organiser", department: "Media", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const teamCoordinators = [
-  { name: "Rohan Kumar", position: "SRM Builds Coordinator", department: "Hackathon", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Ananya Joshi", position: "Cryptic Hunt Coordinator", department: "Mystery Events", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Vikash Mehra", position: "Robo Liga Coordinator", department: "Robotics", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Tanvi Shah", position: "Innowave Coordinator", department: "Innovation", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Karan Malhotra", position: "Code Blitz Coordinator", department: "Speed Coding", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Ishika Bansal", position: "StartUp EXPO Coordinator", department: "Entrepreneurship", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "SRM Builds Coordinator", department: "Hackathon", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Cryptic Hunt Coordinator", department: "Mystery Events", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Robo Liga Coordinator", department: "Robotics", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Innowave Coordinator", department: "Innovation", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Code Blitz Coordinator", department: "Speed Coding", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "StartUp EXPO Coordinator", department: "Entrepreneurship", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const faculty = [
-  { name: "Dr. Rajesh Kumar", position: "Faculty Advisor", department: "CSE Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Dr. Sunita Agarwal", position: "Technical Advisor", department: "IT Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Prof. Anil Sharma", position: "Event Advisor", department: "ECE Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Dr. Meena Rani", position: "Research Advisor", department: "R&D", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "DrName", position: "Faculty Advisor", department: "CSE Department", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Technical Advisor", department: "IT Department", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Event Advisor", department: "ECE Department", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Research Advisor", department: "R&D", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const mentors = [
-  { name: "Sameer Kapoor", position: "Industry Mentor", department: "Google", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Neha Agarwal", position: "Design Mentor", department: "Microsoft", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Akash Gupta", position: "Tech Mentor", department: "Amazon", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Divya Sharma", position: "Startup Mentor", department: "YC Alum", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Industry Mentor", department: "Google", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Design Mentor", department: "Microsoft", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Tech Mentor", department: "Amazon", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Startup Mentor", department: "YC Alum", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const judges = [
-  { name: "Vikram Sinha", position: "Chief Judge", department: "Tech Industry", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Dr. Anita Desai", position: "Academic Judge", department: "IIT Delhi", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Rohit Khanna", position: "Industry Judge", department: "Startup Founder", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
-  { name: "Priyanka Chopra", position: "Design Judge", department: "Design Director", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Chief Judge", department: "Tech Industry", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Academic Judge", department: "IIT Delhi", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Industry Judge", department: "Startup Founder", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Name", position: "Design Judge", department: "Design Director", image: "/VergeWebLogo.png", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 interface Person {
@@ -95,8 +95,7 @@ const PersonnelCard = ({ name, position, department, image, instagram, linkedin 
       {/* Info */}
       <div className="text-center">
         <h3 className="font-orbitron text-lg font-bold text-foreground mb-1">{name}</h3>
-        <p className="text-primary text-sm font-medium mb-1">{position}</p>
-        <p className="text-muted-foreground text-xs mb-4">{department}</p>
+        <p className="text-primary text-m font-medium mb-4">{position}</p>
       </div>
 
       {/* Social Links */}
@@ -182,7 +181,7 @@ const Humans = () => {
                 The <span className="text-gradient-purple">Humans</span>
               </h1>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Meet the brilliant minds behind Verge 2025
+                Meet the brilliant minds behind Verge 2026
               </p>
             </motion.div>
           </div>

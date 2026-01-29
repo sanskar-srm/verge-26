@@ -102,7 +102,7 @@ const Sponsors = () => {
                 Our <span className="text-gradient-purple">Sponsors</span>
               </h1>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                The stellar partners powering Verge 2025
+                The stellar partners powering Verge 2026
               </p>
             </motion.div>
           </div>
@@ -122,7 +122,7 @@ const Sponsors = () => {
                 <span className="font-orbitron text-sm text-primary tracking-widest">TITAN SPONSORS</span>
                 <Star className="w-5 h-5 text-primary" />
               </div>
-              <p className="text-muted-foreground text-sm">Premier partners of Verge 2025</p>
+              <p className="text-muted-foreground text-sm">Premier partners of Verge 2026</p>
             </motion.div>
 
             <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
@@ -235,12 +235,12 @@ const Sponsors = () => {
                     Become a <span className="text-gradient-purple">Sponsor</span>
                   </h2>
                   <p className="text-muted-foreground max-w-lg mx-auto mb-8">
-                    Join the cosmic alliance and reach 5,000+ tech enthusiasts, innovators, and future leaders at Verge 2025.
+                    Join the cosmic alliance and reach 5,000+ tech enthusiasts, innovators, and future leaders at Verge 2026.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <motion.a
-                      href="mailto:sponsors@verge2025.com"
+                      href="mailto:sponsors@verge2026.com"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                       className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-primary text-primary-foreground font-orbitron font-bold transition-all hover:shadow-[0_0_30px_hsl(187_96%_42%/0.5)]"

@@ -106,7 +106,7 @@ const AboutSection = () => {
             <div className="hud-border p-6">
               <p className="font-orbitron text-sm text-primary tracking-widest mb-2">// THE NEBULA HUB</p>
               <h2 className="font-orbitron text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Welcome to <span className="text-gradient-cyan">Verge</span>
+                Welcome to <span className="text-gradient-cyan">VERGE</span>
               </h2>
               
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
@@ -117,7 +117,7 @@ const AboutSection = () => {
 
               <p className="text-muted-foreground leading-relaxed">
                 Two days of non-stop coding, ideation, and exploration await you. From intense hackathons 
-                to mind-bending treasure hunts, Verge 2025 is your launchpad to the stars.
+                to mind-bending treasure hunts, VERGE 2026 is your launchpad to the stars.
               </p>
             </div>
 

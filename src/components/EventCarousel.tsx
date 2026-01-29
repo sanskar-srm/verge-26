@@ -8,21 +8,21 @@ import {
 import EventModal from "./EventModal";
 
 const events = [
-  { icon: Code, title: "SRM Builds", subtitle: "30+ Hour Hackathon", description: "Build, innovate, and compete in this intense coding marathon.", prize: "₹2,00,000+", date: "March 2025", color: "primary" },
-  { icon: Search, title: "Cryptic Hunt", subtitle: "Treasure Hunt", description: "Unravel mysteries and decode clues in this thrilling adventure.", prize: "₹25,000", date: "March 2025", color: "space-purple" },
-  { icon: Lightbulb, title: "Innowave", subtitle: "Ideathon", description: "Transform your boldest ideas into reality.", prize: "₹10,000", date: "March 2025", color: "space-pink" },
-  { icon: Wrench, title: "Bridge O Mania", subtitle: "Engineering Challenge", description: "Design and build the strongest bridge structure.", prize: "₹15,000", date: "March 2025", color: "primary" },
-  { icon: Bug, title: "Bug Bounty", subtitle: "Security Hunt", description: "Find vulnerabilities and bugs in complex systems.", prize: "₹20,000", date: "March 2025", color: "space-purple" },
-  { icon: Camera, title: "Snap Syntax", subtitle: "Photography + Code", description: "Capture the essence of tech through your lens.", prize: "₹8,000", date: "March 2025", color: "space-pink" },
-  { icon: Zap, title: "Code Blitz", subtitle: "Speed Coding", description: "Race against time in rapid-fire coding challenges.", prize: "₹12,000", date: "March 2025", color: "primary" },
-  { icon: Lock, title: "Root Access Denied", subtitle: "CTF Challenge", description: "Hack your way through security barriers.", prize: "₹30,000", date: "March 2025", color: "space-purple" },
-  { icon: Bot, title: "Robo Liga", subtitle: "Robotics Battle", description: "Build and battle your robotic creations.", prize: "₹25,000", date: "March 2025", color: "space-pink" },
-  { icon: Cpu, title: "Mark 1", subtitle: "Hardware Sprint", description: "Design innovative hardware solutions.", prize: "₹18,000", date: "March 2025", color: "primary" },
-  { icon: Gauge, title: "Velocity", subtitle: "Speed Challenge", description: "Test your skills under extreme time pressure.", prize: "₹10,000", date: "March 2025", color: "space-purple" },
-  { icon: RotateCcw, title: "Revvo", subtitle: "Reverse Engineering", description: "Decode and understand complex systems.", prize: "₹15,000", date: "March 2025", color: "space-pink" },
-  { icon: Route, title: "Tracert", subtitle: "Network Challenge", description: "Navigate the digital pathways and networks.", prize: "₹12,000", date: "March 2025", color: "primary" },
-  { icon: Palette, title: "Artistic Aura", subtitle: "Digital Art", description: "Express creativity through digital masterpieces.", prize: "₹8,000", date: "March 2025", color: "space-purple" },
-  { icon: Rocket, title: "StartUp EXPO", subtitle: "Pitch Competition", description: "Pitch your startup idea to investors.", prize: "₹50,000", date: "March 2025", color: "space-pink" },
+  { icon: Code, title: "SRM Builds", subtitle: "30+ Hour Hackathon", description: "Build, innovate, and compete in this intense coding marathon.", prize: "₹2,00,000+", date: "March 2026", color: "primary" },
+  { icon: Search, title: "Cryptic Hunt", subtitle: "Treasure Hunt", description: "Unravel mysteries and decode clues in this thrilling adventure.", prize: "₹25,000", date: "March 2026", color: "space-purple" },
+  { icon: Lightbulb, title: "Innowave", subtitle: "Ideathon", description: "Transform your boldest ideas into reality.", prize: "₹10,000", date: "March 2026", color: "space-pink" },
+  { icon: Wrench, title: "Bridge O Mania", subtitle: "Engineering Challenge", description: "Design and build the strongest bridge structure.", prize: "₹15,000", date: "March 2026", color: "primary" },
+  { icon: Bug, title: "Bug Bounty", subtitle: "Security Hunt", description: "Find vulnerabilities and bugs in complex systems.", prize: "₹20,000", date: "March 2026", color: "space-purple" },
+  { icon: Camera, title: "Snap Syntax", subtitle: "Photography + Code", description: "Capture the essence of tech through your lens.", prize: "₹8,000", date: "March 2026", color: "space-pink" },
+  { icon: Zap, title: "Code Blitz", subtitle: "Speed Coding", description: "Race against time in rapid-fire coding challenges.", prize: "₹12,000", date: "March 2026", color: "primary" },
+  { icon: Lock, title: "Root Access Denied", subtitle: "CTF Challenge", description: "Hack your way through security barriers.", prize: "₹30,000", date: "March 2026", color: "space-purple" },
+  { icon: Bot, title: "Robo Liga", subtitle: "Robotics Battle", description: "Build and battle your robotic creations.", prize: "₹25,000", date: "March 2026", color: "space-pink" },
+  { icon: Cpu, title: "Mark 1", subtitle: "Hardware Sprint", description: "Design innovative hardware solutions.", prize: "₹18,000", date: "March 2026", color: "primary" },
+  { icon: Gauge, title: "Velocity", subtitle: "Speed Challenge", description: "Test your skills under extreme time pressure.", prize: "₹10,000", date: "March 2026", color: "space-purple" },
+  { icon: RotateCcw, title: "Revvo", subtitle: "Reverse Engineering", description: "Decode and understand complex systems.", prize: "₹15,000", date: "March 2026", color: "space-pink" },
+  { icon: Route, title: "Tracert", subtitle: "Network Challenge", description: "Navigate the digital pathways and networks.", prize: "₹12,000", date: "March 2026", color: "primary" },
+  { icon: Palette, title: "Artistic Aura", subtitle: "Digital Art", description: "Express creativity through digital masterpieces.", prize: "₹8,000", date: "March 2026", color: "space-purple" },
+  { icon: Rocket, title: "StartUp EXPO", subtitle: "Pitch Competition", description: "Pitch your startup idea to investors.", prize: "₹50,000", date: "March 2026", color: "space-pink" },
 ];
 
 const colorStyles = {

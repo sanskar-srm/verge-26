@@ -45,7 +45,7 @@ const Contact = () => {
                   Get In Touch
                 </h2>
                 <p className="text-muted-foreground mb-8">
-                  Have questions about Verge 2025? Want to partner with us? 
+                  Have questions about Verge 2026? Want to partner with us? 
                   Send us a message and we'll respond faster than light speed.
                 </p>
 

@@ -120,7 +120,7 @@ const EventModal = ({ isOpen, onClose, event }: EventModalProps) => {
               transition={{ delay: 0.4 }}
               className="text-muted-foreground text-lg leading-relaxed mb-8"
             >
-              {event.description} Join us for an incredible experience at Verge 2025. 
+              {event.description} Join us for an incredible experience at Verge 2026. 
               Compete against the best minds, showcase your skills, and win amazing prizes!
             </motion.p>
 

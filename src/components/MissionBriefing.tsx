@@ -10,7 +10,7 @@ const stats = [
 ];
 
 const terminalText = `> INITIALIZING MISSION BRIEFING...
-> LOADING VERGE 2025 PARAMETERS...
+> LOADING VERGE 2026 PARAMETERS...
 > STATUS: ACTIVE
 
 Welcome to VERGE - the biggest technical extravaganza 
@@ -22,7 +22,7 @@ to compete, collaborate, and create.
 
 Two days of non-stop coding, ideation, and exploration 
 await you. From intense hackathons to mind-bending 
-treasure hunts, Verge 2025 is your launchpad to the stars.
+treasure hunts, Verge 2026 is your launchpad to the stars.
 
 > MISSION STATUS: READY FOR LAUNCH
 > AWAITING CREW MEMBERS...`;

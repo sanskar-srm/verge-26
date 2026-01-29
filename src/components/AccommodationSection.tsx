@@ -48,7 +48,7 @@ const AccommodationSection = () => {
         >
           <p className="font-orbitron text-sm text-primary tracking-widest mb-3">// BASECAMP</p>
           <h2 className="font-orbitron text-3xl md:text-4xl lg:text-5xl font-bold text-foreground">
-            Choose Your <span className="text-gradient-cyan">Orbit</span>
+            Choose Your <span className="text-gradient-cyan">Stay</span>
           </h2>
         </motion.div>
 

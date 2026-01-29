@@ -32,7 +32,7 @@ const AppPage = () => {
                 Verge <span className="text-gradient-purple">App</span>
               </h1>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Your mission control in your pocket. Download the official Verge 2025 app.
+                Your mission control in your pocket. Download the official Verge 2026 app.
               </p>
             </motion.div>
           </div>
@@ -65,7 +65,7 @@ const AppPage = () => {
                         </div>
                         {/* App Content Mockup */}
                         <div className="glass-card p-4 mb-3">
-                          <p className="font-orbitron text-xs text-primary mb-2">VERGE 2025</p>
+                          <p className="font-orbitron text-xs text-primary mb-2">VERGE 2026</p>
                           <h3 className="font-orbitron text-lg font-bold text-foreground">Welcome Back!</h3>
                         </div>
                         <div className="space-y-2">

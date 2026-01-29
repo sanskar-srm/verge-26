@@ -39,37 +39,17 @@ const ControlDeckNavbar = () => {
         isScrolled ? "glass-card border-b border-border/50" : ""
       }`}
     >
-      <div className="container px-4">
-        <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <motion.div
-              animate={{ rotate: [0, 10, 0] }}
-              transition={{ duration: 3, repeat: Infinity }}
-              className="w-8 h-8 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center"
-            >
-              <Rocket className="w-4 h-4 text-primary" />
-            </motion.div>
-            <span className="font-orbitron font-bold text-lg text-foreground">VERGE</span>
-          </Link>
-
-          {/* Control Deck Label (Desktop) */}
-          <div className="hidden lg:flex items-center gap-2 absolute left-1/2 -translate-x-1/2">
-            <div className="flex items-center gap-3 px-4 py-1.5 glass-card rounded-full">
-              <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-              <span className="font-orbitron text-[10px] text-primary tracking-widest">CONTROL DECK</span>
-            </div>
-          </div>
-
+      <div className="container bg-transparent">
+        <div className="flex items-center justify-center h-16 md:h-20">
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-10">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.href;
               return (
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`font-orbitron text-xs tracking-wide transition-colors relative group ${
+                  className={`font-orbitron text-lg tracking-wide transition-colors relative group ${
                     isActive ? "text-primary" : "text-muted-foreground hover:text-primary"
                   }`}
                 >

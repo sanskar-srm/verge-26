@@ -57,7 +57,7 @@ const Schedule = () => {
                 Event <span className="text-gradient-cyan">Schedule</span>
               </h1>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Plan your cosmic journey through Verge 2025
+                Plan your cosmic journey through Verge 2026
               </p>
             </motion.div>
           </div>
