@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { User, Users, GraduationCap, Award, ChevronRight } from "lucide-react";
+import { User, Users, GraduationCap, Award, ChevronRight, Instagram, Linkedin } from "lucide-react";
 import StarfieldBackground from "@/components/StarfieldBackground";
 import ControlDeckNavbar from "@/components/ControlDeckNavbar";
 import NewFooter from "@/components/NewFooter";
@@ -18,50 +18,54 @@ const teamSubTabs = [
 ];
 
 const teamLeads = [
-  { name: "Arjun Sharma", position: "Technical Lead", avatar: "👨‍💻", department: "Computer Science" },
-  { name: "Priya Patel", position: "Design Lead", avatar: "👩‍🎨", department: "UI/UX" },
-  { name: "Rahul Verma", position: "Operations Lead", avatar: "👨‍💼", department: "Management" },
-  { name: "Sneha Gupta", position: "Marketing Lead", avatar: "👩‍💻", department: "Communications" },
-  { name: "Amit Singh", position: "Sponsorship Lead", avatar: "🤝", department: "Business" },
-  { name: "Kavya Reddy", position: "Content Lead", avatar: "✍️", department: "Media" },
+  { name: "Arjun Sharma", position: "Technical Lead", department: "Computer Science", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Priya Patel", position: "Design Lead", department: "UI/UX", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Rahul Verma", position: "Operations Lead", department: "Management", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Sneha Gupta", position: "Marketing Lead", department: "Communications", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Amit Singh", position: "Sponsorship Lead", department: "Business", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Kavya Reddy", position: "Content Lead", department: "Media", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const teamCoordinators = [
-  { name: "Rohan Kumar", position: "SRM Builds Coordinator", avatar: "💻", department: "Hackathon" },
-  { name: "Ananya Joshi", position: "Cryptic Hunt Coordinator", avatar: "🔍", department: "Mystery Events" },
-  { name: "Vikash Mehra", position: "Robo Liga Coordinator", avatar: "🤖", department: "Robotics" },
-  { name: "Tanvi Shah", position: "Innowave Coordinator", avatar: "💡", department: "Innovation" },
-  { name: "Karan Malhotra", position: "Code Blitz Coordinator", avatar: "⚡", department: "Speed Coding" },
-  { name: "Ishika Bansal", position: "StartUp EXPO Coordinator", avatar: "🚀", department: "Entrepreneurship" },
+  { name: "Rohan Kumar", position: "SRM Builds Coordinator", department: "Hackathon", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Ananya Joshi", position: "Cryptic Hunt Coordinator", department: "Mystery Events", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Vikash Mehra", position: "Robo Liga Coordinator", department: "Robotics", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Tanvi Shah", position: "Innowave Coordinator", department: "Innovation", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Karan Malhotra", position: "Code Blitz Coordinator", department: "Speed Coding", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Ishika Bansal", position: "StartUp EXPO Coordinator", department: "Entrepreneurship", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const faculty = [
-  { name: "Dr. Rajesh Kumar", position: "Faculty Advisor", avatar: "👨‍🏫", department: "CSE Department" },
-  { name: "Dr. Sunita Agarwal", position: "Technical Advisor", avatar: "👩‍🏫", department: "IT Department" },
-  { name: "Prof. Anil Sharma", position: "Event Advisor", avatar: "👨‍🎓", department: "ECE Department" },
-  { name: "Dr. Meena Rani", position: "Research Advisor", avatar: "👩‍🔬", department: "R&D" },
+  { name: "Dr. Rajesh Kumar", position: "Faculty Advisor", department: "CSE Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Dr. Sunita Agarwal", position: "Technical Advisor", department: "IT Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Prof. Anil Sharma", position: "Event Advisor", department: "ECE Department", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Dr. Meena Rani", position: "Research Advisor", department: "R&D", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const mentors = [
-  { name: "Sameer Kapoor", position: "Industry Mentor", avatar: "🎯", department: "Google" },
-  { name: "Neha Agarwal", position: "Design Mentor", avatar: "🎨", department: "Microsoft" },
-  { name: "Akash Gupta", position: "Tech Mentor", avatar: "🛠️", department: "Amazon" },
-  { name: "Divya Sharma", position: "Startup Mentor", avatar: "💰", department: "YC Alum" },
+  { name: "Sameer Kapoor", position: "Industry Mentor", department: "Google", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Neha Agarwal", position: "Design Mentor", department: "Microsoft", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Akash Gupta", position: "Tech Mentor", department: "Amazon", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Divya Sharma", position: "Startup Mentor", department: "YC Alum", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
 const judges = [
-  { name: "Vikram Sinha", position: "Chief Judge", avatar: "⚖️", department: "Tech Industry" },
-  { name: "Dr. Anita Desai", position: "Academic Judge", avatar: "📚", department: "IIT Delhi" },
-  { name: "Rohit Khanna", position: "Industry Judge", avatar: "🏢", department: "Startup Founder" },
-  { name: "Priyanka Chopra", position: "Design Judge", avatar: "✨", department: "Design Director" },
+  { name: "Vikram Sinha", position: "Chief Judge", department: "Tech Industry", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Dr. Anita Desai", position: "Academic Judge", department: "IIT Delhi", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Rohit Khanna", position: "Industry Judge", department: "Startup Founder", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
+  { name: "Priyanka Chopra", position: "Design Judge", department: "Design Director", image: "/placeholder.svg", instagram: "https://instagram.com", linkedin: "https://linkedin.com" },
 ];
 
-const PersonnelCard = ({ name, position, avatar, department }: { 
-  name: string; 
-  position: string; 
-  avatar: string; 
+interface Person {
+  name: string;
+  position: string;
   department: string;
-}) => {
+  image: string;
+  instagram: string;
+  linkedin: string;
+}
+
+const PersonnelCard = ({ name, position, department, image, instagram, linkedin }: Person) => {
   return (
     <motion.div
       whileHover={{ y: -5 }}
@@ -73,18 +77,50 @@ const PersonnelCard = ({ name, position, avatar, department }: {
         <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
       </div>
 
-      {/* Avatar */}
-      <div className="w-16 h-16 rounded-xl glass-card flex items-center justify-center text-3xl mb-4 group-hover:scale-110 transition-transform">
-        {avatar}
+      {/* Circular Profile Image */}
+      <div className="relative w-24 h-24 mx-auto mb-4">
+        <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary via-space-purple to-space-pink p-[2px]">
+          <div className="w-full h-full rounded-full bg-background p-1">
+            <img
+              src={image}
+              alt={name}
+              className="w-full h-full rounded-full object-cover"
+            />
+          </div>
+        </div>
+        {/* Glow effect */}
+        <div className="absolute inset-0 rounded-full bg-primary/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity" />
       </div>
 
       {/* Info */}
-      <h3 className="font-orbitron text-lg font-bold text-foreground mb-1">{name}</h3>
-      <p className="text-primary text-sm font-medium mb-1">{position}</p>
-      <p className="text-muted-foreground text-xs">{department}</p>
+      <div className="text-center">
+        <h3 className="font-orbitron text-lg font-bold text-foreground mb-1">{name}</h3>
+        <p className="text-primary text-sm font-medium mb-1">{position}</p>
+        <p className="text-muted-foreground text-xs mb-4">{department}</p>
+      </div>
 
-      {/* Decorative */}
-      <div className="mt-4 pt-4 border-t border-border/50 flex items-center justify-between">
+      {/* Social Links */}
+      <div className="flex justify-center gap-3 mb-4">
+        <a
+          href={instagram}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-9 h-9 rounded-lg glass-card flex items-center justify-center hover:bg-space-pink/20 hover:border-space-pink/50 transition-all group/social"
+        >
+          <Instagram className="w-4 h-4 text-muted-foreground group-hover/social:text-space-pink transition-colors" />
+        </a>
+        <a
+          href={linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-9 h-9 rounded-lg glass-card flex items-center justify-center hover:bg-primary/20 hover:border-primary/50 transition-all group/social"
+        >
+          <Linkedin className="w-4 h-4 text-muted-foreground group-hover/social:text-primary transition-colors" />
+        </a>
+      </div>
+
+      {/* Decorative Footer */}
+      <div className="pt-4 border-t border-border/50 flex items-center justify-between">
         <span className="font-mono text-[10px] text-muted-foreground">STATUS: ACTIVE</span>
         <ChevronRight className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" />
       </div>
@@ -96,7 +132,7 @@ const Humans = () => {
   const [activeTab, setActiveTab] = useState("team");
   const [activeSubTab, setActiveSubTab] = useState("leads");
 
-  const getCurrentData = () => {
+  const getCurrentData = (): Person[] => {
     switch (activeTab) {
       case "team":
         return activeSubTab === "leads" ? teamLeads : teamCoordinators;
@@ -108,6 +144,21 @@ const Humans = () => {
         return judges;
       default:
         return [];
+    }
+  };
+
+  const getSectionTitle = () => {
+    switch (activeTab) {
+      case "team":
+        return activeSubTab === "leads" ? "Event Leads" : "Event Coordinators";
+      case "faculty":
+        return "Faculty Advisors";
+      case "mentors":
+        return "Industry Mentors";
+      case "judges":
+        return "Distinguished Judges";
+      default:
+        return "";
     }
   };
 
@@ -189,8 +240,25 @@ const Humans = () => {
           </section>
         )}
 
+        {/* Section Title */}
+        <section className="py-6">
+          <div className="container px-4">
+            <motion.div
+              key={`title-${activeTab}-${activeSubTab}`}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              className="text-center"
+            >
+              <h2 className="font-orbitron text-2xl md:text-3xl font-bold text-foreground">
+                <span className="text-primary">{getSectionTitle()}</span>
+              </h2>
+              <div className="w-24 h-1 bg-gradient-to-r from-primary via-space-purple to-space-pink mx-auto mt-4 rounded-full" />
+            </motion.div>
+          </div>
+        </section>
+
         {/* Personnel Grid */}
-        <section className="py-12 pb-24">
+        <section className="py-8 pb-24">
           <div className="container px-4">
             <motion.div
               key={`${activeTab}-${activeSubTab}`}
