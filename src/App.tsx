@@ -9,6 +9,7 @@ import Events from "./pages/Events";
 import Schedule from "./pages/Schedule";
 import Sponsors from "./pages/Sponsors";
 import Humans from "./pages/Humans";
+import AppPage from "./pages/App";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import RocketCursor from "./components/RocketCursor";
@@ -27,6 +28,7 @@ const AnimatedRoutes = () => {
         <Route path="/schedule" element={<PageTransition><Schedule /></PageTransition>} />
         <Route path="/sponsors" element={<PageTransition><Sponsors /></PageTransition>} />
         <Route path="/humans" element={<PageTransition><Humans /></PageTransition>} />
+        <Route path="/app" element={<PageTransition><AppPage /></PageTransition>} />
         <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />

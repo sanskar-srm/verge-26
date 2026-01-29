@@ -10,7 +10,7 @@ const HeroSection = () => {
       
       <div className="container relative z-10 px-4">
         <div className="flex flex-col items-center text-center">
-          {/* Black Hole / Planet */}
+          {/* Black Hole / Planet with Logo */}
           <motion.div
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -33,7 +33,7 @@ const HeroSection = () => {
               />
             </div>
             
-            {/* Planet Core */}
+            {/* Planet Core with Logo */}
             <motion.div 
               animate={{ 
                 boxShadow: [
@@ -43,7 +43,7 @@ const HeroSection = () => {
                 ]
               }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-              className="relative w-48 h-48 md:w-64 md:h-64 rounded-full bg-gradient-radial from-space-navy via-background to-background"
+              className="relative w-48 h-48 md:w-64 md:h-64 rounded-full flex items-center justify-center"
               style={{
                 background: `radial-gradient(circle at 30% 30%, 
                   hsl(222 84% 8%) 0%, 
@@ -51,7 +51,22 @@ const HeroSection = () => {
                   hsl(222 84% 2%) 100%
                 )`,
               }}
-            />
+            >
+              {/* Logo inside the planet */}
+              <motion.img
+                src="/placeholder.svg"
+                alt="Verge Logo"
+                className="w-20 h-20 md:w-28 md:h-28 object-contain"
+                animate={{ 
+                  scale: [1, 1.05, 1],
+                  opacity: [0.9, 1, 0.9]
+                }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                style={{
+                  filter: "drop-shadow(0 0 20px hsl(187 96% 42% / 0.5))"
+                }}
+              />
+            </motion.div>
           </motion.div>
 
           {/* Title */}
